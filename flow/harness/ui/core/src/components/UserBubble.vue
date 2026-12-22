@@ -181,7 +181,7 @@ function confirmRewind() {
 		message:
 			__("Everything from this point is removed from the conversation. Changes made by tools are not reverted."),
 		actions: [
-			{ label: __("Cancel"), variant: "outline" },
+			{ label: __("Cancel", null, "Dismiss dialog"), variant: "outline" },
 			{
 				label: __("Rewind"),
 				variant: "solid",

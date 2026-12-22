@@ -6799,17 +6799,11 @@ msgstr "Können Sie den Code nicht scannen?"
 #: flow/harness/ui/core/src/components/WorkspacePanel.vue:215
 #: frappe/core/doctype/custom_docperm/custom_docperm.json:143
 #: frappe/core/doctype/docperm/docperm.json:140
-#: frappe/core/doctype/doctype/doctype_list.js:131
 #: frappe/core/doctype/user_document_type/user_document_type.json:87
 #: frappe/core/doctype/user_invitation/user_invitation.js:36
 #: frappe/email/doctype/notification/notification.json:131
-#: frappe/public/js/frappe/form/reminders.js:53
 #: frappe/public/js/frappe/form/sidebar/assign_to.js:348
 #: frappe/public/js/frappe/ui/background_tasks/background_tasks.js:241
-#: frappe/public/js/frappe/ui/sidebar/arrangement_editor.js:301
-#: frappe/public/js/frappe/views/workspace/workspace.js:1098
-#: ui/src/components/AutomationBuilder/AutomationBuilder.vue:517
-#: ui/src/components/AutomationBuilder/AutomationStepEditor.vue:234
 msgid "Cancel"
 msgstr "Stornieren"
 
@@ -6817,6 +6811,21 @@ msgstr "Stornieren"
 msgctxt "Button in list view actions menu"
 msgid "Cancel"
 msgstr "Stornieren"
+
+#: frappe/public/js/frappe/form/toolbar.js:922
+msgctxt "Cancel document"
+msgid "Cancel"
+msgstr "Stornieren"
+
+#: frappe/core/doctype/doctype/doctype_list.js:131
+#: frappe/public/js/frappe/form/reminders.js:53
+#: frappe/public/js/frappe/ui/sidebar/arrangement_editor.js:301
+#: frappe/public/js/frappe/views/workspace/workspace_edit.js:630
+#: ui/src/components/AutomationBuilder/AutomationBuilder.vue:524
+#: ui/src/components/AutomationBuilder/AutomationStepEditor.vue:234
+msgctxt "Dismiss dialog"
+msgid "Cancel"
+msgstr "Abbrechen"
 
 #: frappe/public/js/frappe/ui/messages.js:85
 msgctxt "Secondary button in warning dialog"

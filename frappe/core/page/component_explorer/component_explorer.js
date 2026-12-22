@@ -966,7 +966,10 @@ frappe.pages["component-explorer"].on_page_load = function (wrapper) {
 							title: __("Archive this project?"),
 							content: __("Its tasks stay readable, but nobody can add to them."),
 							actions: [
-								{ label: __("Cancel"), onclick: (e, modal) => modal.hide() },
+								{
+									label: __("Cancel", null, "Dismiss dialog"),
+									onclick: (e, modal) => modal.hide(),
+								},
 								{
 									label: __("Archive"),
 									variant: "solid",

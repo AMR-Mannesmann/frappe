@@ -10,7 +10,7 @@
 				:loading="deleting"
 				@click="confirm"
 			/>
-			<Button size="lg" :label="__('Cancel')" @click="open = false" />
+			<Button size="lg" :label="__('Cancel', [], 'Dismiss dialog')" @click="open = false" />
 		</div>
 	</BottomSheet>
 	<Dialog
@@ -19,7 +19,7 @@
 		size="sm"
 		:title="title"
 		:actions="[
-			{ label: __('Cancel'), onClick: ({ close }) => close() },
+			{ label: __('Cancel', [], 'Dismiss dialog'), onClick: ({ close }) => close() },
 			{ label: __('Delete'), variant: 'solid', theme: 'red', onClick: confirm },
 		]"
 	/>

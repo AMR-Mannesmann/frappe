@@ -16,7 +16,7 @@ export function confirmDiscard(
     title: __("Unsaved changes"),
     message,
     confirmLabel: __("Confirm"),
-    cancelLabel: __("Cancel"),
+    cancelLabel: __("Cancel", [], "Dismiss dialog"),
     async onConfirm({ close }) {
       close();
       (document.activeElement as HTMLElement | null)?.blur();

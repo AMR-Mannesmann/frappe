@@ -50,7 +50,7 @@ export class ReminderManager {
 			primary_action: () => {
 				return this.create_reminder().then(() => this.dialog.hide());
 			},
-			secondary_action_label: __("Cancel"),
+			secondary_action_label: __("Cancel", null, "Dismiss dialog"),
 			secondary_action: () => {
 				this.dialog.hide();
 			},
